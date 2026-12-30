@@ -17,11 +17,13 @@ Contient [AbletonOSC](https://github.com/ideoforms/AbletonOSC) (licence MIT) et 
 
 La régie du culte pour Windows : musique, paroles, Bible, écrans.
 
-**[Télécharger JPTN-Studio-Setup.exe](https://github.com/jptn-amastarr/ab-assist-bridge/releases/latest/download/JPTN-Studio-Setup.exe)** (155 Mo, version 0.6.1, Windows 10 ou 11, 64 bits)
+**[Télécharger JPTN-Studio-Setup.exe](https://github.com/jptn-amastarr/ab-assist-bridge/releases/latest/download/JPTN-Studio-Setup.exe)** (820 Mo, version 0.7.0 avec Bible Assist, Windows 10 ou 11, 64 bits, 2 Go libres)
 
 1. Double-clique le fichier, puis **Installer**. Si Windows affiche « Windows a protégé votre ordinateur » : « Informations complémentaires », puis « Exécuter quand même ». Le programme n'est pas signé.
 2. Si Windows demande l'accès au réseau, autorise-le : sans ça, les iPad et iPhone ne trouvent pas la régie.
 
 L'installation marche sans Internet. Déjà installé ? Relance ce fichier pour mettre à jour : les chants et les réglages restent.
 
-Contient [Electron](https://github.com/electron/electron) et [AbletonOSC](https://github.com/ideoforms/AbletonOSC) (licences MIT).
+**Bible Assist** écoute le micro choisi et propose les versets cités. Rien ne s'affiche sans votre accord, aucun son n'est enregistré. C'est une première version : essayez-la sans public, avec votre carte son, avant un culte.
+
+Contient [Electron](https://github.com/electron/electron), [AbletonOSC](https://github.com/ideoforms/AbletonOSC), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), les modèles [Whisper](https://github.com/openai/whisper) et [multilingual-e5](https://huggingface.co/intfloat/multilingual-e5-small) (licences MIT), et [Python](https://docs.python.org/3/license.html).
