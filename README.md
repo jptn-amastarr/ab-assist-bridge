@@ -24,6 +24,8 @@ La régie du culte pour Windows : musique, paroles, Bible, écrans.
 
 L'installation marche sans Internet. Déjà installé ? Relance ce fichier pour mettre à jour : les chants et les réglages restent.
 
+**PC avec une carte graphique Nvidia (8 Go conseillés) :** télécharge aussi [Bible-Assist-Precision.zip](https://github.com/jptn-amastarr/ab-assist-bridge/releases/latest/download/Bible-Assist-Precision.zip) (2 Go) et laisse-le à côté de l'installeur, **sans l'ouvrir**, avant de cliquer sur Installer. L'écoute est plus précise et plus rapide. Il faut alors 4,5 Go libres.
+
 **Bible Assist** écoute le micro choisi et propose les versets cités. Rien ne s'affiche sans votre accord, aucun son n'est enregistré. C'est une première version : essayez-la sans public, avec votre carte son, avant un culte.
 
-Contient [Electron](https://github.com/electron/electron), [AbletonOSC](https://github.com/ideoforms/AbletonOSC), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), les modèles [Whisper](https://github.com/openai/whisper) et [multilingual-e5](https://huggingface.co/intfloat/multilingual-e5-small) (licences MIT), et [Python](https://docs.python.org/3/license.html).
+Contient [Electron](https://github.com/electron/electron), [AbletonOSC](https://github.com/ideoforms/AbletonOSC), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), les modèles [Whisper](https://github.com/openai/whisper) et [multilingual-e5](https://huggingface.co/intfloat/multilingual-e5-small) (licences MIT), et [Python](https://docs.python.org/3/license.html). Le fichier de précision contient la bibliothèque cuBLAS de NVIDIA, sous sa propre licence, jointe.
