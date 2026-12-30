@@ -17,7 +17,7 @@ Contient [AbletonOSC](https://github.com/ideoforms/AbletonOSC) (licence MIT) et 
 
 La régie du culte pour Windows : musique, paroles, Bible, écrans.
 
-**[Télécharger JPTN-Studio-Setup.exe](https://github.com/jptn-amastarr/ab-assist-bridge/releases/latest/download/JPTN-Studio-Setup.exe)** (820 Mo, version 0.7.0 avec Bible Assist, Windows 10 ou 11, 64 bits, 2 Go libres)
+**[Télécharger JPTN-Studio-Setup.exe](https://github.com/jptn-amastarr/ab-assist-bridge/releases/latest/download/JPTN-Studio-Setup.exe)** (820 Mo, version 0.8.0 avec Bible Assist, Windows 10 ou 11, 64 bits, 2 Go libres)
 
 1. Double-clique le fichier, puis **Installer**. Si Windows affiche « Windows a protégé votre ordinateur » : « Informations complémentaires », puis « Exécuter quand même ». Le programme n'est pas signé.
 2. Si Windows demande l'accès au réseau, autorise-le : sans ça, les iPad et iPhone ne trouvent pas la régie.
